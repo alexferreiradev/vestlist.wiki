@@ -10,6 +10,7 @@ O sistema irá trabalhar com os seguintes dados:
 
 Atributos de list:
  - nome: varchar(45)
+ - status: bool, #coment: informa se esta feita ou não
  - fk_teacher: integer
 
 Atributos de teacher:
@@ -23,3 +24,8 @@ Atributos de dout:
 
 Atributos de subject:
  - nome: varchar(45)
+
+# Funções de negócio
+Funções que são necessárias além do crud básico. Funções por UC:
+- getTotalOfCompletedLists: Retornar o total de listas de um professor que estão marcadas como completas.
+
