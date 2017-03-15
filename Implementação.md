@@ -9,14 +9,17 @@ O sistema irá trabalhar com os seguintes dados:
 # Tabelas 
 
 Atributos de list:
- - nome
- - fk_teacher
+ - nome: varchar(45)
+ - fk_teacher: integer
+
 Atributos de teacher:
- - nome
- - fk_subject
+ - nome: varchar(45)
+ - fk_subject: integer
+
 Atributos de dout:
- - questao
- - details
- - fk_list
+ - questao: integer
+ - details: varchar(255)
+ - fk_list: integer
+
 Atributos de subject:
- - nome
+ - nome: varchar(45)
